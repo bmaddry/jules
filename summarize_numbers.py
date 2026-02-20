@@ -12,6 +12,7 @@ Examples:
 from __future__ import annotations
 
 import sys
+import statistics
 from typing import List
 
 
@@ -34,12 +35,14 @@ def summarize(nums: List[float]) -> str:
     minimum = min(nums)
     maximum = max(nums)
     mean = sum(nums) / count
+    median = statistics.median(nums)
 
     return (
-        f"count: {count}\n"
-        f"min:   {minimum}\n"
-        f"max:   {maximum}\n"
-        f"mean:  {mean}\n"
+        f"count:  {count}\n"
+        f"min:    {minimum}\n"
+        f"max:    {maximum}\n"
+        f"mean:   {mean}\n"
+        f"median: {median}\n"
     )
 
 
